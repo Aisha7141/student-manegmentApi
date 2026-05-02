@@ -20,7 +20,7 @@ public class StudentController {
         this.studentRepository = studentRepository;
     }
 
-    @GetMapping("/calculate-grades")
+    @PostMapping("/calculate-grades")
     public List<Student> calculateGrades () {
 
         List<Student> students = studentRepository.findAll();
