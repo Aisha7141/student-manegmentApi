@@ -1,0 +1,23 @@
+POST http://localhost:8080/api/Students
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "course": "DATA2410",
+  "marks": 85
+}
+
+###
+
+POST http://localhost:8080/api/Students
+Content-Type: application/json
+
+{
+  "name": "Jane Smith",
+  "course": "DATA2410",
+  "marks": 92
+}
+
+###
+
+POST http://localhost:8080/api/Students/calculate-grades
