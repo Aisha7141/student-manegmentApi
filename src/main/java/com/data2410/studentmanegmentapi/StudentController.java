@@ -22,6 +22,13 @@ public class StudentController {
     public StudentController (StudentRepository studentRepository) {
         this.studentRepository = studentRepository;
     }
+
+    // Endpoint ro create a new student, this is used for testing
+    @PostMapping
+    public Student createStudent(@RequestBody Student student) {
+        return studentRepository.save(student);
+    }
+
     // Calculate grades endpoint
     @PostMapping("/calculate-grades")
     public List<Student> calculateGrades () {
@@ -40,7 +47,7 @@ public class StudentController {
      // help method that is used to determine student's grad ebased on their mark
     private String getGrade(int marks) {
 
-        if (marks >= 90) return "A"; // if the student has a mark that is 80 or higher, assign grade A
+        if (marks >= 90) return "A"; // if the student has a mark that is 90 or higher, assign grade A
         if (marks >= 80) return "B";
         if (marks >= 70) return "C";
         return "D"; // other remaining values falls into the grade D category
