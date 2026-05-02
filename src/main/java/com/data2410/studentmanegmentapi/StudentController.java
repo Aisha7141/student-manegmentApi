@@ -23,6 +23,11 @@ public class StudentController {
         this.studentRepository = studentRepository;
     }
 
+    @GetMapping
+    public List<Student> getAllStudents() {
+        return studentRepository.findAll();
+    }
+
     // Endpoint ro create a new student, this is used for testing
     @PostMapping
     public Student createStudent(@RequestBody Student student) {
