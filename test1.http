@@ -21,3 +21,29 @@ Content-Type: application/json
 ###
 
 POST http://localhost:8080/api/Students/calculate-grades
+###
+
+GET http://localhost:8080/api/Students/1
+
+###
+
+PUT http://localhost:8080/api/Students/1
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "course": "DATA2410",
+  "marks": 95
+}
+
+###
+
+DELETE http://localhost:8080/api/Students/2
+
+###
+
+GET http://localhost:8080/api/Students/2
+
+###
+
+GET http://localhost:8080/api/Students/report
